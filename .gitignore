@@ -1,0 +1,19 @@
+# Generated video output (regenerate with the app)
+outputs/
+
+# Development previews / QA stills
+preview/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS / editor / logs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
